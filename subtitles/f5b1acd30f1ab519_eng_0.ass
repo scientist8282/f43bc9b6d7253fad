@@ -1,0 +1,366 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.36,0:00:04.04,Default,,0,0,0,,Water.
+Dialogue: 0,0:00:04.68,0:00:06.20,Default,,0,0,0,,Earth.
+Dialogue: 0,0:00:06.48,0:00:08.32,Default,,0,0,0,,Fire.
+Dialogue: 0,0:00:08.64,0:00:10.24,Default,,0,0,0,,Air.
+Dialogue: 0,0:00:10.60,0:00:13.92,Default,,0,0,0,,Long ago the four nations\Nlived together in harmony.
+Dialogue: 0,0:00:14.12,0:00:18.12,Default,,0,0,0,,Then everything changed\Nwhen the Fire Nation attacked.
+Dialogue: 0,0:00:18.68,0:00:22.40,Default,,0,0,0,,Only the Avatar, master of all\Nfour elements, could stop them.
+Dialogue: 0,0:00:22.60,0:00:24.48,Default,,0,0,0,,But when the world needed him most
+Dialogue: 0,0:00:24.56,0:00:25.84,Default,,0,0,0,,He vanished.
+Dialogue: 0,0:00:26.24,0:00:29.64,Default,,0,0,0,,100 years passed and my brother and I\Ndiscovered the new Avatar,
+Dialogue: 0,0:00:29.84,0:00:31.40,Default,,0,0,0,,an airbender named Aang.
+Dialogue: 0,0:00:31.76,0:00:33.60,Default,,0,0,0,,And although his airbending skills\Nare great,
+Dialogue: 0,0:00:33.72,0:00:36.20,Default,,0,0,0,,he has a lot to learn before\Nhe's ready to save anyone.
+Dialogue: 0,0:00:36.40,0:00:37.36,Default,,0,0,0,,Oof.
+Dialogue: 0,0:00:37.44,0:00:40.56,Default,,0,0,0,,But I believe Aang can save the world.
+Dialogue: 0,0:00:48.36,0:00:51.80,Default,,0,0,0,,Ever since you joined us, you've been\Nnothing but selfish and unhelpful.
+Dialogue: 0,0:00:51.88,0:00:52.84,Default,,0,0,0,,What?
+Dialogue: 0,0:00:53.04,0:00:54.76,Default,,0,0,0,,Look here, sugar queen.
+Dialogue: 0,0:00:54.84,0:00:58.44,Default,,0,0,0,,I gave up everything I had so that\NI could teach Aang earthbending.
+Dialogue: 0,0:00:58.52,0:01:01.52,Default,,0,0,0,,So don't you talk to me\Nabout being selfish.
+Dialogue: 0,0:01:01.72,0:01:03.60,Default,,0,0,0,,The Avatar is alive.
+Dialogue: 0,0:01:03.88,0:01:06.28,Default,,0,0,0,,I want you to find him, and end him.
+Dialogue: 0,0:01:08.24,0:01:09.40,Default,,0,0,0,,This is crazy!
+Dialogue: 0,0:01:09.60,0:01:11.92,Default,,0,0,0,,How can we beat a guy\Nwho blows things up with his mind?
+Dialogue: 0,0:01:12.12,0:01:13.12,Default,,0,0,0,,We can't!
+Dialogue: 0,0:01:33.00,0:01:34.32,Default,,0,0,0,,How could you do this to me?
+Dialogue: 0,0:01:34.52,0:01:35.92,Default,,0,0,0,,You betrayed me.
+Dialogue: 0,0:01:37.04,0:01:38.52,Default,,0,0,0,,You brought this on yourself.
+Dialogue: 0,0:01:39.08,0:01:40.12,Default,,0,0,0,,I had no choice.
+Dialogue: 0,0:02:00.24,0:02:02.36,Default,,0,0,0,,Okay, I'm ready for some training.
+Dialogue: 0,0:02:20.20,0:02:21.64,Default,,0,0,0,,Good job, Twinkle-toes.
+Dialogue: 0,0:02:21.72,0:02:23.24,Default,,0,0,0,,Visualize, then attack.
+Dialogue: 0,0:02:26.84,0:02:29.00,Default,,0,0,0,,Maybe you should take\Nyour own advice, Toph.
+Dialogue: 0,0:02:29.84,0:02:30.80,Default,,0,0,0,,What's the matter?
+Dialogue: 0,0:02:30.88,0:02:32.92,Default,,0,0,0,,Can't handle some dirt,\NMadam Fussy-britches?
+Dialogue: 0,0:02:37.88,0:02:40.80,Default,,0,0,0,,Sorry, did I splash you, mud slug?
+Dialogue: 0,0:02:47.64,0:02:49.12,Default,,0,0,0,,Are we taking a break?
+Dialogue: 0,0:02:52.36,0:02:53.36,Default,,0,0,0,,Sneak attack!
+Dialogue: 0,0:02:55.20,0:02:57.72,Default,,0,0,0,,Sokka, sneak attacks don't work\Nif you yell it out loud.
+Dialogue: 0,0:03:01.48,0:03:02.48,Default,,0,0,0,,Hungry for a mud pie?
+Dialogue: 0,0:03:04.84,0:03:07.24,Default,,0,0,0,,I'll give you a mud pie.
+Dialogue: 0,0:03:12.60,0:03:15.04,Default,,0,0,0,,Guys, I thought we were\Nsupposed to be training me.
+Dialogue: 0,0:03:16.56,0:03:18.48,Default,,0,0,0,,Very well, pupil.
+Dialogue: 0,0:03:18.64,0:03:20.84,Default,,0,0,0,,I believe we've had enough training\Nfor today.
+Dialogue: 0,0:03:21.64,0:03:25.12,Default,,0,0,0,,While Katara cleans up,\Nlet's go have some fun.
+Dialogue: 0,0:03:25.48,0:03:27.24,Default,,0,0,0,,-Yes!\N-Yeah!
+Dialogue: 0,0:03:37.16,0:03:39.40,Default,,0,0,0,,Look at all those messenger hawks.
+Dialogue: 0,0:03:39.60,0:03:42.08,Default,,0,0,0,,You know, I've been thinking\Nabout getting one for myself.
+Dialogue: 0,0:03:42.16,0:03:43.88,Default,,0,0,0,,That way, I wouldn't\Nhave to talk to anyone.
+Dialogue: 0,0:03:44.00,0:03:45.64,Default,,0,0,0,,I could just send them messages.
+Dialogue: 0,0:03:45.96,0:03:49.00,Default,,0,0,0,,I got to say, I like the idea\Nof not talking to you.
+Dialogue: 0,0:03:49.68,0:03:52.44,Default,,0,0,0,,So, guys, what are we gonna get\Nwith our last silver piece?
+Dialogue: 0,0:03:53.52,0:03:54.96,Default,,0,0,0,,We can get more money.
+Dialogue: 0,0:03:56.32,0:03:57.40,Default,,0,0,0,,Right there.
+Dialogue: 0,0:04:05.68,0:04:08.28,Default,,0,0,0,,This is where you seeing people\Nare at a disadvantage.
+Dialogue: 0,0:04:08.52,0:04:11.84,Default,,0,0,0,,Everyone guesses wrong because the dealer\Nmoves the rock at the last minute.
+Dialogue: 0,0:04:12.24,0:04:14.16,Default,,0,0,0,,But, I can feel it with my earthbending.
+Dialogue: 0,0:04:27.36,0:04:30.36,Default,,0,0,0,,You there. Want to play a friendly game?
+Dialogue: 0,0:04:30.44,0:04:31.96,Default,,0,0,0,,How could I possibly play?
+Dialogue: 0,0:04:32.36,0:04:33.72,Default,,0,0,0,,I'm blind.
+Dialogue: 0,0:04:33.80,0:04:35.72,Default,,0,0,0,,You don't have to see to be lucky.
+Dialogue: 0,0:05:00.88,0:05:01.84,Default,,0,0,0,,"Flamey-o," Toph.
+Dialogue: 0,0:05:02.12,0:05:03.92,Default,,0,0,0,,Wow, fancy guessing.
+Dialogue: 0,0:05:04.12,0:05:05.96,Default,,0,0,0,,You are amazing at this.
+Dialogue: 0,0:05:06.24,0:05:08.80,Default,,0,0,0,,Would you like to make the game\Na little more interesting?
+Dialogue: 0,0:05:09.28,0:05:10.44,Default,,0,0,0,,More interesting?
+Dialogue: 0,0:05:10.84,0:05:11.92,Default,,0,0,0,,How?
+Dialogue: 0,0:05:12.04,0:05:16.12,Default,,0,0,0,,Well, let's say you toss in\Nyour friend's fine sword there.
+Dialogue: 0,0:05:16.20,0:05:20.40,Default,,0,0,0,,Then I'll put up 20 silver pieces\Nagainst it, and that's more interesting.
+Dialogue: 0,0:05:21.48,0:05:23.32,Default,,0,0,0,,I'll do it for 40 silver pieces.
+Dialogue: 0,0:05:24.68,0:05:26.64,Default,,0,0,0,,Forty silver pieces it is.
+Dialogue: 0,0:05:47.36,0:05:49.60,Default,,0,0,0,,Sorry, little lady, but...
+Dialogue: 0,0:05:50.84,0:05:51.84,Default,,0,0,0,,I won!
+Dialogue: 0,0:06:01.44,0:06:04.68,Default,,0,0,0,,Where did you guys get\Nthe money to buy all this stuff?
+Dialogue: 0,0:06:04.76,0:06:05.92,Default,,0,0,0,,Toph got us money.
+Dialogue: 0,0:06:06.40,0:06:10.08,Default,,0,0,0,,She scammed one of those guys in town\Nwho moves shells around all sneaky-like.
+Dialogue: 0,0:06:11.16,0:06:12.96,Default,,0,0,0,,She used earthbending to win the game.
+Dialogue: 0,0:06:13.04,0:06:14.00,Default,,0,0,0,,Classic.
+Dialogue: 0,0:06:14.08,0:06:15.56,Default,,0,0,0,,So she cheated.
+Dialogue: 0,0:06:16.16,0:06:18.40,Default,,0,0,0,,Hey, I only cheated\Nbecause he was cheating.
+Dialogue: 0,0:06:18.60,0:06:19.80,Default,,0,0,0,,I cheated a cheater.
+Dialogue: 0,0:06:20.12,0:06:21.20,Default,,0,0,0,,What's wrong with that?
+Dialogue: 0,0:06:21.56,0:06:24.24,Default,,0,0,0,,I'm just saying, this isn't something\Nwe should make a habit of doing.
+Dialogue: 0,0:06:24.64,0:06:27.64,Default,,0,0,0,,Why? Because it's fun, and you hate fun?
+Dialogue: 0,0:06:28.00,0:06:29.64,Default,,0,0,0,,I don't hate fun.
+Dialogue: 0,0:06:30.00,0:06:31.96,Default,,0,0,0,,See? Fun.
+Dialogue: 0,0:06:35.76,0:06:38.04,Default,,0,0,0,,Katara, I'll personally make you\Nan Avatar-promise
+Dialogue: 0,0:06:38.12,0:06:40.12,Default,,0,0,0,,that we won't make a habit\Nof doing these scams.
+Dialogue: 0,0:08:04.12,0:08:06.68,Default,,0,0,0,,Guys, I think these scams\Nhave gone far enough.
+Dialogue: 0,0:08:06.76,0:08:08.96,Default,,0,0,0,,If you keep doing them,\Nsomething bad is gonna happen.
+Dialogue: 0,0:08:09.04,0:08:12.68,Default,,0,0,0,,Could you for once stop being\Nsuch a sourpuss and just lighten up?
+Dialogue: 0,0:08:13.20,0:08:14.40,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:08:14.48,0:08:16.12,Default,,0,0,0,,You think I should be more like you?
+Dialogue: 0,0:08:16.32,0:08:17.76,Default,,0,0,0,,Like some wild child?
+Dialogue: 0,0:08:18.08,0:08:19.48,Default,,0,0,0,,Yeah, maybe.
+Dialogue: 0,0:08:19.68,0:08:21.44,Default,,0,0,0,,Maybe then,\Nyou'd see how great we have it.
+Dialogue: 0,0:08:21.52,0:08:22.64,Default,,0,0,0,,I mean, look at us.
+Dialogue: 0,0:08:22.72,0:08:25.00,Default,,0,0,0,,We're traveling around the world,\Nmaking easy money,
+Dialogue: 0,0:08:25.08,0:08:27.80,Default,,0,0,0,,having fun, with no parents\Nto tell us what to do.
+Dialogue: 0,0:08:28.64,0:08:30.44,Default,,0,0,0,,I see...
+Dialogue: 0,0:08:30.52,0:08:32.44,Default,,0,0,0,,You're acting like this\Nbecause of your parents.
+Dialogue: 0,0:08:33.08,0:08:35.08,Default,,0,0,0,,-Whatever.\N-They were controlling over you,
+Dialogue: 0,0:08:35.16,0:08:38.16,Default,,0,0,0,,so you ran away, and now you act\Nlike your parents don't exist.
+Dialogue: 0,0:08:38.40,0:08:40.92,Default,,0,0,0,,You act like you hate them, but you don't.
+Dialogue: 0,0:08:41.16,0:08:42.36,Default,,0,0,0,,You just feel guilty.
+Dialogue: 0,0:08:42.56,0:08:43.64,Default,,0,0,0,,I do hate them.
+Dialogue: 0,0:08:43.88,0:08:44.92,Default,,0,0,0,,I don't think so.
+Dialogue: 0,0:08:45.24,0:08:46.60,Default,,0,0,0,,I think you miss them.
+Dialogue: 0,0:08:46.76,0:08:51.04,Default,,0,0,0,,But you just don't wanna deal with that,\Nso instead you act like this crazy person.
+Dialogue: 0,0:08:51.24,0:08:53.56,Default,,0,0,0,,Look, I ran away to help Aang.
+Dialogue: 0,0:08:53.80,0:08:55.40,Default,,0,0,0,,You know what? It doesn't matter.
+Dialogue: 0,0:08:55.48,0:08:57.96,Default,,0,0,0,,These scams put us all at risk,\Nand we don't need that.
+Dialogue: 0,0:08:58.12,0:09:00.12,Default,,0,0,0,,We've already got some\Nthird-eyed freak after us.
+Dialogue: 0,0:09:00.60,0:09:02.20,Default,,0,0,0,,Speaking of that third-eyed freak
+Dialogue: 0,0:09:02.40,0:09:04.20,Default,,0,0,0,,I think I've come up with a name for him.
+Dialogue: 0,0:09:04.28,0:09:07.60,Default,,0,0,0,,What do you think of\N"Sparky-sparky Boom Man"?
+Dialogue: 0,0:09:08.28,0:09:09.60,Default,,0,0,0,,Just think about it.
+Dialogue: 0,0:09:09.88,0:09:12.16,Default,,0,0,0,,We have enough money.\NYou need to stop this.
+Dialogue: 0,0:09:12.72,0:09:15.56,Default,,0,0,0,,I'll stop when I want to stop,\Nand not when you tell me.
+Dialogue: 0,0:09:24.72,0:09:26.56,Default,,0,0,0,,Speaking of money, I'm off to spend some.
+Dialogue: 0,0:09:27.08,0:09:28.20,Default,,0,0,0,,See you guys later.
+Dialogue: 0,0:09:34.00,0:09:35.96,Default,,0,0,0,,Hawky, welcome to team Avatar.
+Dialogue: 0,0:09:36.56,0:09:38.40,Default,,0,0,0,,My name's Sokka, and I'm your new owner,
+Dialogue: 0,0:09:38.48,0:09:41.72,Default,,0,0,0,,and as such, I should warn you that\Nthere's already a lemur in our group,
+Dialogue: 0,0:09:41.80,0:09:44.00,Default,,0,0,0,,so I don't want to see any fighting.
+Dialogue: 0,0:09:45.32,0:09:46.60,Default,,0,0,0,,Good wittle messenger hawky.
+Dialogue: 0,0:09:46.68,0:09:48.68,Default,,0,0,0,,Who's got pretty feathers?
+Dialogue: 0,0:09:55.32,0:09:57.20,Default,,0,0,0,,You're right, Hawky. This is bad.
+Dialogue: 0,0:10:11.72,0:10:15.40,Default,,0,0,0,,Toph, when I was in town, I found\Nsomething that you're not gonna like.
+Dialogue: 0,0:10:15.84,0:10:17.92,Default,,0,0,0,,Well, it sounds like a sheet of paper,
+Dialogue: 0,0:10:18.00,0:10:20.32,Default,,0,0,0,,but I guess you're referring to\Nwhat's on the sheet of paper.
+Dialogue: 0,0:10:21.00,0:10:23.24,Default,,0,0,0,,It's a wanted poster, of you.
+Dialogue: 0,0:10:23.56,0:10:25.16,Default,,0,0,0,,They've nicknamed you "the runaway."
+Dialogue: 0,0:10:25.64,0:10:28.04,Default,,0,0,0,,A wanted poster! That's so great.
+Dialogue: 0,0:10:28.72,0:10:29.80,Default,,0,0,0,,"The runaway."
+Dialogue: 0,0:10:29.88,0:10:31.20,Default,,0,0,0,,I love my new nickname.
+Dialogue: 0,0:10:31.28,0:10:32.92,Default,,0,0,0,,Is there a picture of me?\NDoes it look good?
+Dialogue: 0,0:10:36.68,0:10:38.40,Default,,0,0,0,,Well, yeah, actually,\Nit does look pretty good.
+Dialogue: 0,0:10:38.60,0:10:40.12,Default,,0,0,0,,But, Toph, you're missing the point.
+Dialogue: 0,0:10:40.68,0:10:41.92,Default,,0,0,0,,Maybe Katara was right.
+Dialogue: 0,0:10:42.12,0:10:44.04,Default,,0,0,0,,These scams are drawing\Ntoo much attention to us.
+Dialogue: 0,0:10:44.56,0:10:46.48,Default,,0,0,0,,Don't be such a worrywart\Nlike your sister.
+Dialogue: 0,0:10:46.80,0:10:47.88,Default,,0,0,0,,Think of it this way.
+Dialogue: 0,0:10:47.96,0:10:50.40,Default,,0,0,0,,Now you have plenty of money\Nto help with the invasion plan.
+Dialogue: 0,0:10:51.64,0:10:53.04,Default,,0,0,0,,Well, that is true.
+Dialogue: 0,0:10:53.48,0:10:55.76,Default,,0,0,0,,I had this idea of making armor for Appa.
+Dialogue: 0,0:10:58.24,0:11:01.60,Default,,0,0,0,,Here's a little extra so you can get\Nyourself a nice map of the Fire Nation.
+Dialogue: 0,0:11:01.88,0:11:02.88,Default,,0,0,0,,You know what?
+Dialogue: 0,0:11:03.00,0:11:04.12,Default,,0,0,0,,Make it an atlas.
+Dialogue: 0,0:11:04.32,0:11:06.80,Default,,0,0,0,,I do like expensive atlases...
+Dialogue: 0,0:11:07.00,0:11:10.40,Default,,0,0,0,,Of course you do, and that's why\Nthis wanted poster
+Dialogue: 0,0:11:10.48,0:11:12.72,Default,,0,0,0,,is going to stay our little secret.
+Dialogue: 0,0:11:16.48,0:11:19.20,Default,,0,0,0,,Sokka, tell me you didn't buy a bird.
+Dialogue: 0,0:11:19.76,0:11:22.20,Default,,0,0,0,,Not just a bird. A messenger bird.
+Dialogue: 0,0:11:22.28,0:11:25.32,Default,,0,0,0,,Now we can send messages\Nall over the world, even to Gran-gran.
+Dialogue: 0,0:11:25.76,0:11:27.28,Default,,0,0,0,,Wow, how does it work?
+Dialogue: 0,0:11:28.08,0:11:31.00,Default,,0,0,0,,I never actually\Nthought about that.
+Dialogue: 0,0:11:31.28,0:11:34.12,Default,,0,0,0,,Hawky, Gran-gran, South Pole.
+Dialogue: 0,0:11:35.92,0:11:37.00,Default,,0,0,0,,I think he gets it.
+Dialogue: 0,0:11:39.24,0:11:41.24,Default,,0,0,0,,Hawky, make nice!
+Dialogue: 0,0:11:41.44,0:11:42.72,Default,,0,0,0,,Bad Hawky.
+Dialogue: 0,0:11:49.64,0:11:51.96,Default,,0,0,0,,Well, look who decided to join us.
+Dialogue: 0,0:11:52.04,0:11:53.28,Default,,0,0,0,,Where have you two been?
+Dialogue: 0,0:11:53.36,0:11:54.72,Default,,0,0,0,,Off scamming again?
+Dialogue: 0,0:11:55.16,0:11:56.32,Default,,0,0,0,,Yes, we were.
+Dialogue: 0,0:11:56.80,0:12:00.00,Default,,0,0,0,,And I suppose you don't think\Nwhat you're doing is dangerous at all?
+Dialogue: 0,0:12:00.24,0:12:01.20,Default,,0,0,0,,No, I don't.
+Dialogue: 0,0:12:01.28,0:12:02.28,Default,,0,0,0,,Really?
+Dialogue: 0,0:12:02.36,0:12:03.60,Default,,0,0,0,,Yes, really.
+Dialogue: 0,0:12:03.68,0:12:06.00,Default,,0,0,0,,Well then, what's this?
+Dialogue: 0,0:12:06.56,0:12:07.92,Default,,0,0,0,,I don't know!
+Dialogue: 0,0:12:08.00,0:12:10.00,Default,,0,0,0,,I mean, seriously, what's with you people?
+Dialogue: 0,0:12:10.08,0:12:11.20,Default,,0,0,0,,I'm blind!
+Dialogue: 0,0:12:11.52,0:12:12.88,Default,,0,0,0,,It's a wanted poster of you.
+Dialogue: 0,0:12:12.96,0:12:14.20,Default,,0,0,0,,"The runaway."
+Dialogue: 0,0:12:14.40,0:12:17.04,Default,,0,0,0,,Is that what you're called now?\NAre you proud of this?
+Dialogue: 0,0:12:17.20,0:12:18.16,Default,,0,0,0,,Where did you get that?
+Dialogue: 0,0:12:18.24,0:12:19.96,Default,,0,0,0,,It doesn't matter where I got it.\NThe fact is...
+Dialogue: 0,0:12:20.04,0:12:21.28,Default,,0,0,0,,You went through my stuff.
+Dialogue: 0,0:12:21.36,0:12:22.56,Default,,0,0,0,,You had no right.
+Dialogue: 0,0:12:23.00,0:12:25.24,Default,,0,0,0,,Your stuff was messy,\Nand I was just straightening up,
+Dialogue: 0,0:12:25.32,0:12:26.84,Default,,0,0,0,,and I happened to stumble across it.
+Dialogue: 0,0:12:27.24,0:12:29.80,Default,,0,0,0,,That's a lie. You're lying, Katara.
+Dialogue: 0,0:12:30.36,0:12:34.32,Default,,0,0,0,,Fine, it's a lie, but you've been\Nso out of control lately,
+Dialogue: 0,0:12:34.40,0:12:35.76,Default,,0,0,0,,I knew something was up.
+Dialogue: 0,0:12:35.92,0:12:38.16,Default,,0,0,0,,I knew you were hiding something,\Nand you were.
+Dialogue: 0,0:12:38.68,0:12:41.32,Default,,0,0,0,,Don't you walk away from me\Nwhile I'm talking to you.
+Dialogue: 0,0:12:41.64,0:12:42.64,Default,,0,0,0,,Really, mom?
+Dialogue: 0,0:12:42.88,0:12:43.92,Default,,0,0,0,,Or what are you going to do?
+Dialogue: 0,0:12:44.00,0:12:44.96,Default,,0,0,0,,Send me to my room?
+Dialogue: 0,0:12:45.08,0:12:46.12,Default,,0,0,0,,I wish I could.
+Dialogue: 0,0:12:46.20,0:12:49.64,Default,,0,0,0,,Well, you can't, because you're not my mom\Nand you're not their mom.
+Dialogue: 0,0:12:50.72,0:12:51.96,Default,,0,0,0,,I never said I was.
+Dialogue: 0,0:12:52.20,0:12:54.00,Default,,0,0,0,,No, but you certainly act like it.
+Dialogue: 0,0:12:54.28,0:12:57.08,Default,,0,0,0,,You think it's your job\Nto boss everyone around, but it's not.
+Dialogue: 0,0:12:57.28,0:12:59.64,Default,,0,0,0,,You're just a regular kid\Nlike the rest of us,
+Dialogue: 0,0:12:59.72,0:13:01.96,Default,,0,0,0,,so stop acting like you\Ncan tell me what to do.
+Dialogue: 0,0:13:02.08,0:13:03.80,Default,,0,0,0,,I can do whatever I want.
+Dialogue: 0,0:13:05.56,0:13:07.08,Default,,0,0,0,,I don't act that way.
+Dialogue: 0,0:13:07.40,0:13:09.40,Default,,0,0,0,,Sokka, do I act motherly?
+Dialogue: 0,0:13:09.60,0:13:11.16,Default,,0,0,0,,Hey, I'm staying out of this one.
+Dialogue: 0,0:13:11.60,0:13:12.56,Default,,0,0,0,,What do you think, Aang?
+Dialogue: 0,0:13:12.64,0:13:13.80,Default,,0,0,0,,Do I act like a mom?
+Dialogue: 0,0:13:13.88,0:13:15.44,Default,,0,0,0,,Well, I...
+Dialogue: 0,0:13:15.52,0:13:16.92,Default,,0,0,0,,Stop rubbing your eye\Nand speak clearly when you talk.
+Dialogue: 0,0:13:17.00,0:13:18.20,Default,,0,0,0,,Yes, ma'am.
+Dialogue: 0,0:13:18.44,0:13:20.24,Default,,0,0,0,,I can't be around you right now.
+Dialogue: 0,0:13:20.44,0:13:22.56,Default,,0,0,0,,Well, I can't be around you.
+Dialogue: 0,0:13:24.92,0:13:26.40,Default,,0,0,0,,I know, Hawky.
+Dialogue: 0,0:13:26.60,0:13:27.88,Default,,0,0,0,,Why can't they just get along?
+Dialogue: 0,0:13:32.44,0:13:35.64,Default,,0,0,0,,Hey, Aang, you want to test out\Nmy messenger hawk with me?
+Dialogue: 0,0:13:35.80,0:13:36.76,Default,,0,0,0,,I've got an idea.
+Dialogue: 0,0:13:36.84,0:13:37.80,Default,,0,0,0,,Sure.
+Dialogue: 0,0:13:38.36,0:13:42.96,Default,,0,0,0,,I'm gonna send a note to Katara and say\Nit's from Toph, who wants to apologize.
+Dialogue: 0,0:13:43.16,0:13:45.16,Default,,0,0,0,,Then everyone will be friends again.
+Dialogue: 0,0:13:45.36,0:13:48.76,Default,,0,0,0,,I got to say, Sokka, you continue\Nto impress me with your ideas.
+Dialogue: 0,0:13:48.96,0:13:50.16,Default,,0,0,0,,It's a gift.
+Dialogue: 0,0:13:53.00,0:13:54.36,Default,,0,0,0,,"Dear Katara.
+Dialogue: 0,0:13:54.56,0:13:56.60,Default,,0,0,0,,"Sorry for everything.
+Dialogue: 0,0:13:56.68,0:13:57.96,Default,,0,0,0,,"Your friend, Toph."
+Dialogue: 0,0:14:09.76,0:14:11.56,Default,,0,0,0,,I know this is from you, Sokka.
+Dialogue: 0,0:14:11.64,0:14:13.48,Default,,0,0,0,,Toph can't write.
+Dialogue: 0,0:14:13.56,0:14:15.92,Default,,0,0,0,,You're all driving me crazy.
+Dialogue: 0,0:14:17.32,0:14:19.12,Default,,0,0,0,,I can't believe\Nwe forgot Toph can't write.
+Dialogue: 0,0:14:19.32,0:14:20.76,Default,,0,0,0,,Yep, we're idiots.
+Dialogue: 0,0:14:21.44,0:14:24.52,Default,,0,0,0,,I guess Plan B is we send a note to Toph\Npretending it's from Katara.
+Dialogue: 0,0:14:24.88,0:14:26.88,Default,,0,0,0,,I think we're gonna run into\Na similar problem...
+Dialogue: 0,0:14:26.96,0:14:28.92,Default,,0,0,0,,Sorry, Hawky.
+Dialogue: 0,0:14:29.00,0:14:30.80,Default,,0,0,0,,Looks like I'm gonna have\Nto do this without your help.
+Dialogue: 0,0:14:32.52,0:14:34.04,Default,,0,0,0,,Come on, we need to talk.
+Dialogue: 0,0:14:43.12,0:14:44.56,Default,,0,0,0,,So, let me guess.
+Dialogue: 0,0:14:44.64,0:14:46.08,Default,,0,0,0,,You brought me out here\Nto tell me your sister's
+Dialogue: 0,0:14:46.16,0:14:48.56,Default,,0,0,0,,not as annoying as I make her out to be.
+Dialogue: 0,0:14:48.64,0:14:50.16,Default,,0,0,0,,Nah, she's pretty much a pain.
+Dialogue: 0,0:14:51.56,0:14:53.64,Default,,0,0,0,,She's always got to be right\Nabout everything,
+Dialogue: 0,0:14:53.72,0:14:56.56,Default,,0,0,0,,and she gets all bossy,\Nand involved, and in your business.
+Dialogue: 0,0:14:56.88,0:14:58.96,Default,,0,0,0,,Yeah, I don't know\Nhow you can deal with it.
+Dialogue: 0,0:14:59.60,0:15:02.08,Default,,0,0,0,,Actually, in a way, I rely on it.
+Dialogue: 0,0:15:02.76,0:15:03.92,Default,,0,0,0,,I don't understand.
+Dialogue: 0,0:15:04.16,0:15:06.72,Default,,0,0,0,,When our mom died,\Nthat was the hardest time in my life.
+Dialogue: 0,0:15:07.08,0:15:11.56,Default,,0,0,0,,Our family was a mess, but Katara,\Nshe had so much strength.
+Dialogue: 0,0:15:11.76,0:15:14.76,Default,,0,0,0,,She stepped up\Nand took on so much responsibility.
+Dialogue: 0,0:15:14.96,0:15:17.40,Default,,0,0,0,,She helped fill the void\Nthat was left by our mom.
+Dialogue: 0,0:15:17.60,0:15:19.68,Default,,0,0,0,,I guess I never thought about that.
+Dialogue: 0,0:15:20.20,0:15:21.84,Default,,0,0,0,,I'm gonna tell you something crazy.
+Dialogue: 0,0:15:22.04,0:15:23.88,Default,,0,0,0,,I never told anyone this before...
+Dialogue: 0,0:15:23.96,0:15:27.88,Default,,0,0,0,,But honestly, I'm not sure I can remember\Nwhat my mother looked like.
+Dialogue: 0,0:15:28.36,0:15:32.16,Default,,0,0,0,,It really seems like, my whole life,\NKatara's been the one looking out for me.
+Dialogue: 0,0:15:32.72,0:15:36.12,Default,,0,0,0,,She's always been the one that's there,\Nand now...
+Dialogue: 0,0:15:36.32,0:15:40.76,Default,,0,0,0,,When I try to remember my mom,\NKatara's is the only face I can picture.
+Dialogue: 0,0:15:41.36,0:15:44.84,Default,,0,0,0,,The truth is,\Nsometimes Katara does act motherly,
+Dialogue: 0,0:15:45.08,0:15:46.72,Default,,0,0,0,,but that's not always a bad thing.
+Dialogue: 0,0:15:47.12,0:15:50.20,Default,,0,0,0,,She's compassionate and kind,\Nand she actually cares about me.
+Dialogue: 0,0:15:50.88,0:15:53.24,Default,,0,0,0,,You know, the real me.
+Dialogue: 0,0:15:54.12,0:15:55.96,Default,,0,0,0,,That's more than my own mom.
+Dialogue: 0,0:15:58.12,0:16:00.20,Default,,0,0,0,,Don't ever tell her I said any of this.
+Dialogue: 0,0:16:00.52,0:16:01.92,Default,,0,0,0,,Hey, my lips are sealed.
+Dialogue: 0,0:16:10.08,0:16:12.00,Default,,0,0,0,,Hi, Toph. Um, I want to...
+Dialogue: 0,0:16:12.08,0:16:13.20,Default,,0,0,0,,Katara, stop.
+Dialogue: 0,0:16:13.40,0:16:14.40,Default,,0,0,0,,You don't need to apologize.
+Dialogue: 0,0:16:14.48,0:16:16.32,Default,,0,0,0,,I was the one being stupid.
+Dialogue: 0,0:16:16.40,0:16:19.20,Default,,0,0,0,,These scams are out of control,\Nand I'm done with them.
+Dialogue: 0,0:16:19.68,0:16:21.92,Default,,0,0,0,,Actually, I wasn't going to apologize.
+Dialogue: 0,0:16:22.56,0:16:25.12,Default,,0,0,0,,I was gonna say,\NI want to pull a scam with you.
+Dialogue: 0,0:16:26.36,0:16:28.28,Default,,0,0,0,,What? You want to pull a scam?
+Dialogue: 0,0:16:28.68,0:16:31.56,Default,,0,0,0,,Not just any scam. The ultimate scam.
+Dialogue: 0,0:16:31.80,0:16:34.24,Default,,0,0,0,,What do you say, Toph? Just me and you.
+Dialogue: 0,0:16:34.44,0:16:35.64,Default,,0,0,0,,One last go.
+Dialogue: 0,0:16:35.84,0:16:36.84,Default,,0,0,0,,You in?
+Dialogue: 0,0:16:36.92,0:16:38.28,Default,,0,0,0,,You know I'm in.
+Dialogue: 0,0:16:38.48,0:16:40.36,Default,,0,0,0,,Now what's this idea of yours?
+Dialogue: 0,0:16:45.48,0:16:46.64,Default,,0,0,0,,The plan is simple.
+Dialogue: 0,0:16:46.72,0:16:49.20,Default,,0,0,0,,This wanted poster says\Nyou're worth a lot of money,
+Dialogue: 0,0:16:49.28,0:16:51.72,Default,,0,0,0,,ten times more than you've made\Nin all your scams...
+Dialogue: 0,0:16:52.28,0:16:55.04,Default,,0,0,0,,So, I'm gonna turn you in\Nand collect the reward.
+Dialogue: 0,0:16:55.12,0:16:58.16,Default,,0,0,0,,Then you metalbend yourself out of jail,\Nand we're on our way.
+Dialogue: 0,0:17:02.60,0:17:04.28,Default,,0,0,0,,How could you do this to me?
+Dialogue: 0,0:17:04.56,0:17:05.88,Default,,0,0,0,,You betrayed me!
+Dialogue: 0,0:17:06.68,0:17:08.32,Default,,0,0,0,,You brought this on yourself.
+Dialogue: 0,0:17:08.64,0:17:09.76,Default,,0,0,0,,I had no choice.
+Dialogue: 0,0:17:16.00,0:17:18.96,Default,,0,0,0,,You did the right thing\Nby turning in the runaway.
+Dialogue: 0,0:17:19.04,0:17:21.04,Default,,0,0,0,,The right thing is its own reward.
+Dialogue: 0,0:17:21.16,0:17:23.12,Default,,0,0,0,,Well, I'm happy to hear you say that.
+Dialogue: 0,0:17:24.20,0:17:26.68,Default,,0,0,0,,But... I still want the actual reward.
+Dialogue: 0,0:17:27.00,0:17:28.36,Default,,0,0,0,,Of course. Right this way.
+Dialogue: 0,0:17:42.64,0:17:44.56,Default,,0,0,0,,Hey, what kind of cell is this?
+Dialogue: 0,0:17:45.08,0:17:46.20,Default,,0,0,0,,A wooden one.
+Dialogue: 0,0:17:55.04,0:17:57.72,Default,,0,0,0,,That's her. That's the girl\Nyou were looking for.
+Dialogue: 0,0:18:06.92,0:18:09.64,Default,,0,0,0,,Do you think this scam of theirs\Nshould be taking this long?
+Dialogue: 0,0:18:09.72,0:18:11.40,Default,,0,0,0,,I was just wondering the same thing.
+Dialogue: 0,0:18:11.48,0:18:12.48,Default,,0,0,0,,We'd better check it out.
+Dialogue: 0,0:18:12.56,0:18:14.44,Default,,0,0,0,,You two behave.
+Dialogue: 0,0:18:14.52,0:18:16.08,Default,,0,0,0,,Appa's in charge.
+Dialogue: 0,0:18:26.68,0:18:27.96,Default,,0,0,0,,Wait, it's a trap.
+Dialogue: 0,0:18:28.32,0:18:30.44,Default,,0,0,0,,Really? No kidding.
+Dialogue: 0,0:18:30.80,0:18:33.32,Default,,0,0,0,,Is that why we're sitting\Nin a wooden cage right now?
+Dialogue: 0,0:18:33.64,0:18:35.80,Default,,0,0,0,,Gee, how'd you figure out it was a trap?
+Dialogue: 0,0:18:35.96,0:18:37.40,Default,,0,0,0,,Not for us, Katara.
+Dialogue: 0,0:18:37.60,0:18:38.80,Default,,0,0,0,,We're the bait.
+Dialogue: 0,0:18:39.00,0:18:40.32,Default,,0,0,0,,He wants Aang.
+Dialogue: 0,0:18:41.72,0:18:43.32,Default,,0,0,0,,I can't believe I was so stupid.
+Dialogue: 0,0:18:43.80,0:18:46.28,Default,,0,0,0,,See, this is exactly why\NI'm against these scams.
+Dialogue: 0,0:18:46.36,0:18:47.72,Default,,0,0,0,,I knew this would happen.
+Dialogue: 0,0:18:47.84,0:18:49.88,Default,,0,0,0,,But this was your idea.
+Dialogue: 0,0:18:49.96,0:18:51.12,Default,,0,0,0,,I know.
+Dialogue: 0,0:18:51.52,0:18:54.08,Default,,0,0,0,,I wanted to show you\Nthat I'm not so motherly.
+Dialogue: 0,0:18:54.28,0:18:57.04,Default,,0,0,0,,I wanted to show you\Nthat I can have fun, too.
+Dialogue: 0,0:18:57.40,0:18:59.28,Default,,0,0,0,,Katara, you are fun.
+Dialogue: 0,0:18:59.80,0:19:02.28,Default,,0,0,0,,If nothing else,\Nyou're at least fun to argue with.
+Dialogue: 0,0:19:02.84,0:19:05.88,Default,,0,0,0,,I know your relationship\Nwith your parents is complicated,
+Dialogue: 0,0:19:06.36,0:19:08.00,Default,,0,0,0,,and I shouldn't have said what I said.
+Dialogue: 0,0:19:08.20,0:19:09.16,Default,,0,0,0,,It's okay.
+Dialogue: 0,0:19:09.60,0:19:13.76,Default,,0,0,0,,I was really mad when you said that\Nbecause, well, because maybe it's true.
+Dialogue: 0,0:19:14.04,0:19:18.60,Default,,0,0,0,,I try not to think about it, but when\NI left, I probably really hurt them.
+Dialogue: 0,0:19:22.04,0:19:23.64,Default,,0,0,0,,Where do you think they might be?
+Dialogue: 0,0:19:23.72,0:19:25.24,Default,,0,0,0,,Where do you think anyone is?
+Dialogue: 0,0:19:38.12,0:19:39.24,Default,,0,0,0,,Sokka, watch out!
+Dialogue: 0,0:19:40.60,0:19:43.00,Default,,0,0,0,,It's sparky-sparky boom man.
+Dialogue: 0,0:19:43.16,0:19:45.64,Default,,0,0,0,,You know, I'm starting to think\Nthat name doesn't quite fit.
+Dialogue: 0,0:19:55.00,0:19:56.92,Default,,0,0,0,,What are we gonna do?
+Dialogue: 0,0:19:57.00,0:19:58.96,Default,,0,0,0,,I don't know.\NI wish we had some earth or water.
+Dialogue: 0,0:19:59.04,0:20:00.00,Default,,0,0,0,,We need bendables.
+Dialogue: 0,0:20:00.68,0:20:01.88,Default,,0,0,0,,What about your meteor bracelet?
+Dialogue: 0,0:20:02.04,0:20:03.00,Default,,0,0,0,,You could make a saw.
+Dialogue: 0,0:20:03.40,0:20:04.84,Default,,0,0,0,,I left it back at camp.
+Dialogue: 0,0:20:04.92,0:20:06.68,Default,,0,0,0,,I was worried they would take it.
+Dialogue: 0,0:20:16.56,0:20:18.28,Default,,0,0,0,,Um, Katara?
+Dialogue: 0,0:20:18.36,0:20:19.36,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:20:19.68,0:20:20.64,Default,,0,0,0,,Just fine.
+Dialogue: 0,0:20:20.76,0:20:22.24,Default,,0,0,0,,Well, what are you doing?
+Dialogue: 0,0:20:22.32,0:20:24.44,Default,,0,0,0,,I'm making my own water.
+Dialogue: 0,0:20:30.76,0:20:32.76,Default,,0,0,0,,Katara, you're a genius.
+Dialogue: 0,0:20:32.84,0:20:35.16,Default,,0,0,0,,A sweaty, stinky genius.
+Dialogue: 0,0:20:48.16,0:20:49.44,Default,,0,0,0,,This guy is too good.
+Dialogue: 0,0:20:49.52,0:20:51.44,Default,,0,0,0,,He shoots fire from his brain.
+Dialogue: 0,0:20:51.76,0:20:53.76,Default,,0,0,0,,We should split up.\NHe can't chase us both.
+Dialogue: 0,0:21:20.04,0:21:21.24,Default,,0,0,0,,Aang, get up.
+Dialogue: 0,0:21:22.76,0:21:23.80,Default,,0,0,0,,Let's get out of here.
+Dialogue: 0,0:21:52.20,0:21:53.28,Default,,0,0,0,,Hey, I got it.
+Dialogue: 0,0:21:53.36,0:21:54.88,Default,,0,0,0,,The perfect name for that guy.
+Dialogue: 0,0:21:54.96,0:21:55.96,Default,,0,0,0,,Combustion Man.
+Dialogue: 0,0:21:56.04,0:21:57.00,Default,,0,0,0,,Good job, Sokka.
+Dialogue: 0,0:21:57.08,0:21:59.56,Default,,0,0,0,,Now let's get out of here\Nbefore Combustion Man catches us.
+Dialogue: 0,0:22:00.04,0:22:01.60,Default,,0,0,0,,See? It fits so well.
+Dialogue: 0,0:22:09.04,0:22:10.44,Default,,0,0,0,,Well, I'm exhausted.
+Dialogue: 0,0:22:10.68,0:22:12.00,Default,,0,0,0,,Hawky, how about you, buddy?
+Dialogue: 0,0:22:12.16,0:22:14.84,Default,,0,0,0,,Yeah, you're such a lazy little bird.
+Dialogue: 0,0:22:15.32,0:22:17.72,Default,,0,0,0,,Katara, I need your help.
+Dialogue: 0,0:22:20.00,0:22:21.32,Default,,0,0,0,,What is it, Toph?
+Dialogue: 0,0:22:21.40,0:22:23.40,Default,,0,0,0,,I need you to write\Nsome things down for me.
+Dialogue: 0,0:22:23.72,0:22:25.52,Default,,0,0,0,,I want to send a letter to my parents.
+Dialogue: 0,0:22:27.16,0:22:28.84,Default,,0,0,0,,I'll be happy to help.
+Dialogue: 0,0:22:40.60,0:22:42.08,Default,,0,0,0,,Hey, where'd Hawky go?
